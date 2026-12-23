@@ -30,7 +30,7 @@ Dann http://localhost:8000 aufrufen.
 - style.css: responsive Darstellung, Fokuszustände und Drucklayouts
 - app.js: Navigation, tastaturbedienbare Behandlungs-Tabs und Druckfunktionen
 - AI_DISCLOSURE.md: Umfang und Grenzen der KI-Unterstützung
-- robots.txt: absichtliche Sperre für kooperative Suchmaschinen
+- robots.txt: sperrt KI-Trainings-Crawler; Suchmaschinen dürfen lesen (siehe „Sichtbarkeit“)
 - README.md: Projekt- und Betriebsinformationen
 
 ## Inhalte / Sitemap
@@ -73,6 +73,16 @@ Diese Aussagen beziehen sich auf den hier enthaltenen Code, nicht auf unbekannte
 
 Die noindex/nofollow-Metadaten und robots.txt sind keine Zugriffskontrolle. Vertrauliche Daten gehören nicht auf eine öffentlich erreichbare Staging-Seite. Für nicht öffentliche Vorschauen echten Zugriffsschutz konfigurieren.
 
+## Sichtbarkeit
+
+Zweck: Die Inhalte sind fachlich noch nicht geprüft. Sie sollen deshalb nicht in Suchergebnissen erscheinen und nicht für KI-Training verwendet werden. Wer die Seite fachlich durchsehen möchte, kommt über den direkten Link.
+
+- index.html trägt `<meta name="robots" content="noindex,nofollow">`. Suchmaschinen müssen die Seite abrufen dürfen, um diese Anweisung zu sehen. Deshalb sperrt robots.txt sie nicht: Eine per robots.txt gesperrte Adresse kann trotzdem in Suchergebnissen auftauchen.
+- robots.txt bittet bekannte KI-Trainings-Crawler, die Seite nicht zu lesen. Die Liste ist nicht vollständig.
+- robots.txt wirkt nur im Wurzelverzeichnis einer Domain, also unter zittern.at, nicht unter einer GitHub-Pages-Adresse mit Unterordner.
+
+Beides sind Bitten an kooperative Crawler, kein Zugriffsschutz. Erst nach der fachlichen Freigabe wird `noindex,nofollow` entfernt.
+
 ## Tests / Qualität
 
 Keine automatische Browserprüfung, kein Screenreader-Test und keine zertifizierte Barrierefreiheitsprüfung dieser rekonstruierten Fassung durchgeführt. Semantisches HTML, Fokuszustände, Sprunglink, Tabs-Tastatursteuerung und Reduced-Motion-Regel sind als Grundlagen enthalten; eine WCAG-Konformität wird nicht behauptet.
@@ -89,7 +99,7 @@ Vor dem Livegang manuell prüfen: mobile Navigation, Tab-Reihenfolge, Tastaturbe
 - [ ] Browser-, Mobilgeräte-, Tastatur- und Screenreader-Tests durchführen.
 - [ ] HTTPS, Sicherheitsheader und gegebenenfalls Staging-Zugriffsschutz einrichten.
 - [ ] Keine Patientendaten, Zugangsschlüssel oder vertraulichen Notizen committen.
-- [ ] Erst nach Freigabe noindex/nofollow und robots.txt anpassen.
+- [ ] Erst nach Freigabe noindex/nofollow entfernen und robots.txt erneut prüfen.
 - [ ] Suchmaschinen-Sitemap erst mit bestätigter Produktionsdomain erzeugen.
 
 ## Rechte / Lizenz
