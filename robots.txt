@@ -1,8 +1,7 @@
 # robots.txt – zittern.at
 # Erstellt mit KI-Unterstützung (Claude)
-# Zweck: Inhalte nicht für KI-Training freigeben. Suchmaschinen dürfen crawlen;
-# bis zur fachlichen Freigabe verhindert <meta name="robots" content="noindex,nofollow">
-# die Aufnahme in den Suchindex.
+# Zweck: Inhalte nicht für KI-Training freigeben. Suchmaschinen dürfen lesen und
+# aufnehmen; Titel und Beschreibung nennen „KI-Recherche, fachlich ungeprüft“.
 
 User-agent: GPTBot
 Disallow: /
@@ -29,6 +28,24 @@ User-agent: meta-externalagent
 Disallow: /
 
 User-agent: cohere-ai
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: MistralAI-Training
+Disallow: /
+
+User-agent: Reflectionbot
+Disallow: /
+
+User-agent: ElevenlabsCrawler
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
+
+User-agent: ICC-Crawler
 Disallow: /
 
 User-agent: *
