@@ -4,7 +4,7 @@ Zittern verstehen. Menschen sehen.
 
 Deutschsprachiger, statischer Informationsprototyp über essentiellen Tremor, Behandlungen, fokussierten Ultraschall und respektvolle Begegnungen. Schwerpunkt: Österreich.
 
-> Nicht medizinisch freigegeben. Keine individuelle ärztliche Beratung. Noch nicht für die öffentliche Veröffentlichung freigegeben.
+> Nicht medizinisch freigegeben. Keine individuelle ärztliche Beratung. Die Seite ist öffentlich und auffindbar, damit Fachleute die Inhalte durchsehen können; eine fachärztliche Prüfung steht noch aus.
 
 ## Projektstatus
 
@@ -45,7 +45,7 @@ Dann http://localhost:8000 aufrufen.
 8. Hilfe und druckbare Notizen
 9. KI-Nutzung und Transparenz
 10. Quellen
-11. Projektstatus und Datenschutz-Hinweise
+11. Impressum, Projektstatus und Datenschutz-Hinweise
 
 Alle Bereiche sind Ankerabschnitte einer gemeinsamen HTML-Seite.
 
@@ -93,7 +93,7 @@ Vor dem Livegang manuell prüfen: mobile Navigation, Tab-Reihenfolge, Tastaturbe
 ## Checkliste vor Veröffentlichung
 
 - [ ] Domainrechte, Betreiber und Kontakt bestätigen.
-- [ ] Vollständiges Impressum und passende Datenschutzerklärung ergänzen.
+- [ ] Impressum (Angaben ergänzt) und Datenschutzhinweise rechtlich prüfen.
 - [ ] Fachärztliche Prüfung aller medizinischen Aussagen und Quellen dokumentieren.
 - [ ] Zulassungsstatus, österreichische Versorgung und Finanzierung aktuell prüfen.
 - [ ] KI-Offenlegung auf tatsächlichen Workflow und Änderungen abstimmen.
