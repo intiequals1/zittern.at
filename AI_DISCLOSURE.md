@@ -12,7 +12,7 @@ KI-Unterstützung bei Recherche und Quellenzusammenfassung, Informationsarchitek
 
 ## Menschliche Prüfung
 
-Eine fachärztliche oder juristische Prüfung ist für diese Fassung nicht dokumentiert. Die Bestätigung eines Repository-Commits ist keine medizinische oder rechtliche Freigabe. Verantwortliche Redaktion und tatsächliche Betreiberangaben müssen vor Veröffentlichung festgelegt werden.
+Eine fachärztliche oder juristische Prüfung ist für diese Fassung nicht dokumentiert. Die Bestätigung eines Repository-Commits ist keine medizinische oder rechtliche Freigabe. Betreiber und Medieninhaber stehen im Impressum der Webseite; eine verantwortliche medizinische Redaktion ist noch nicht festgelegt.
 
 ## Risiken und Grenzen
 

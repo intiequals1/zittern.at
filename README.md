@@ -4,7 +4,7 @@ Zittern verstehen. Menschen sehen.
 
 Deutschsprachiger, statischer Informationsprototyp über essentiellen Tremor, Behandlungen, fokussierten Ultraschall und respektvolle Begegnungen. Schwerpunkt: Österreich.
 
-> Nicht medizinisch freigegeben. Keine individuelle ärztliche Beratung. Noch nicht für die öffentliche Veröffentlichung freigegeben.
+> Nicht medizinisch freigegeben. Keine individuelle ärztliche Beratung. Die Seite ist öffentlich und auffindbar, damit Fachleute die Inhalte durchsehen können; eine fachärztliche Prüfung steht noch aus.
 
 ## Projektstatus
 
@@ -45,7 +45,7 @@ Dann http://localhost:8000 aufrufen.
 8. Hilfe und druckbare Notizen
 9. KI-Nutzung und Transparenz
 10. Quellen
-11. Projektstatus und Datenschutz-Hinweise
+11. Impressum, Projektstatus und Datenschutz-Hinweise
 
 Alle Bereiche sind Ankerabschnitte einer gemeinsamen HTML-Seite.
 
@@ -71,17 +71,18 @@ Keine Cookies, externen Schriften, eingebetteten Videos, Analytics, KI-API oder 
 
 Diese Aussagen beziehen sich auf den hier enthaltenen Code, nicht auf unbekannte spätere Hosting- oder Drittanbieter-Konfigurationen. Webserver können Zugriffsprotokolle speichern. Betreiberbezogene Datenschutzinformationen fehlen noch.
 
-Die noindex/nofollow-Metadaten und robots.txt sind keine Zugriffskontrolle. Vertrauliche Daten gehören nicht auf eine öffentlich erreichbare Staging-Seite. Für nicht öffentliche Vorschauen echten Zugriffsschutz konfigurieren.
+robots.txt ist keine Zugriffskontrolle. Vertrauliche Daten gehören nicht auf eine öffentlich erreichbare Staging-Seite. Für nicht öffentliche Vorschauen echten Zugriffsschutz konfigurieren.
 
 ## Sichtbarkeit
 
-Zweck: Die Inhalte sind fachlich noch nicht geprüft. Sie sollen deshalb nicht in Suchergebnissen erscheinen und nicht für KI-Training verwendet werden. Wer die Seite fachlich durchsehen möchte, kommt über den direkten Link.
+Zweck: Die Seite soll gefunden werden, auch von Fachleuten, die sie durchsehen möchten. Weil die Inhalte fachlich noch nicht geprüft sind, soll das schon im Suchergebnis erkennbar sein.
 
-- index.html trägt `<meta name="robots" content="noindex,nofollow">`. Suchmaschinen müssen die Seite abrufen dürfen, um diese Anweisung zu sehen. Deshalb sperrt robots.txt sie nicht: Eine per robots.txt gesperrte Adresse kann trotzdem in Suchergebnissen auftauchen.
+- index.html enthält kein `noindex` mehr. Suchmaschinen dürfen die Seite aufnehmen.
+- Titel, Beschreibung (`meta description`) und die Hinweiszeile oben auf der Seite nennen „KI-Recherche, fachlich ungeprüft“. Suchmaschinen können Titel und Beschreibung im Suchergebnis kürzen oder durch eigenen Text ersetzen.
 - robots.txt bittet bekannte KI-Trainings-Crawler, die Seite nicht zu lesen. Die Liste ist nicht vollständig.
 - robots.txt wirkt nur im Wurzelverzeichnis einer Domain, also unter zittern.at, nicht unter einer GitHub-Pages-Adresse mit Unterordner.
 
-Beides sind Bitten an kooperative Crawler, kein Zugriffsschutz. Erst nach der fachlichen Freigabe wird `noindex,nofollow` entfernt.
+robots.txt ist eine Bitte an kooperative Crawler, kein Zugriffsschutz. Nach einer fachlichen Prüfung werden die Hinweise in Titel, Beschreibung und Hinweiszeile gemeinsam angepasst.
 
 ## Tests / Qualität
 
@@ -92,14 +93,14 @@ Vor dem Livegang manuell prüfen: mobile Navigation, Tab-Reihenfolge, Tastaturbe
 ## Checkliste vor Veröffentlichung
 
 - [ ] Domainrechte, Betreiber und Kontakt bestätigen.
-- [ ] Vollständiges Impressum und passende Datenschutzerklärung ergänzen.
+- [ ] Impressum (Angaben ergänzt) und Datenschutzhinweise rechtlich prüfen.
 - [ ] Fachärztliche Prüfung aller medizinischen Aussagen und Quellen dokumentieren.
 - [ ] Zulassungsstatus, österreichische Versorgung und Finanzierung aktuell prüfen.
 - [ ] KI-Offenlegung auf tatsächlichen Workflow und Änderungen abstimmen.
 - [ ] Browser-, Mobilgeräte-, Tastatur- und Screenreader-Tests durchführen.
 - [ ] HTTPS, Sicherheitsheader und gegebenenfalls Staging-Zugriffsschutz einrichten.
 - [ ] Keine Patientendaten, Zugangsschlüssel oder vertraulichen Notizen committen.
-- [ ] Erst nach Freigabe noindex/nofollow entfernen und robots.txt erneut prüfen.
+- [ ] Nach Freigabe den Hinweis „fachlich ungeprüft“ in Titel, Beschreibung und Hinweiszeile anpassen und robots.txt erneut prüfen.
 - [ ] Suchmaschinen-Sitemap erst mit bestätigter Produktionsdomain erzeugen.
 
 ## Rechte / Lizenz
